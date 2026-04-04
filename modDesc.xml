@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="94">
+<author>Fabian</author>
+<version>1.0.0.0</version>
+
+<title>
+<en>Lime Factory Industry</en>
+<de>Kalkfabrik Indistrie</de>
+<fr>Usine De Chaux</fr>
+<br>Fábrica De Calcário</br>
+</title>
+
+<description>
+<en><![CDATA[A factory that turns stones into limestone.
+-Category: Placeable - Production - Factories
+-Price: 80.000 $
+-Monthly upkeep: $350
+-Capacity: 45.000 l]]></en>
+<de><![CDATA[Eine Fabrik, die Steine in Kalkstein verwandelt.
+-Kategorie: Platzierbar - Produktion - Fabriken
+-Preis: 80.000 €
+Monatliche Instandhaltung: 350€
+-Kapazität: 45.000 l]]></de>
+<fr><![CDATA[Une usine qui transforme les pierres en calcaire.
+-Catégorie : Placeable - Production - Usines
+-Prix : 80.000 €
+-Entretien mensuel : 350€
+-Capacité : 45.000 l]]></fr>
+<br><![CDATA[Uma fábrica que transforma as pedras em calcário.
+-Categoria: Colocáveis -  Produção -  Fábricas
+-Preço: 80.000 $
+-Manutenção mensal: 350$
+-Capacidade: 45.000 l]]></br>
+</description>
+
+<iconFilename>icon_Factory.dds</iconFilename>
+
+<multiplayer supported="true" />
+
+<storeItems>
+<storeItem xmlFilename="ironFurnace.xml"/>
+</storeItems>
+
+
+<l10n>
+<text name="shopItem_limeProcessing"> <en>Lime factory</en> <de>Kalkfabrik</de> <fr>Usine de chaux</fr> <br>Fábrica de calcário</br> </text>
+<text name="function_productionPointLime"> <en>In this factory, the stones collected from the fields are processed into limestone.</en> <de>In dieser Fabrik werden, die auf den Feldern gesammelten Steine, durch einen Prozess zu Kalkstein verarbeitet.</de> <fr>Dans cette usine, vous prenez les pierres collectées dans les champs, et grâce à un processus, elles deviendront du calcaire.</fr> <br>Essa fábrica você leva as pedras recolhidas dos terrenos, e atravez de um processo elas irá se tornar calcário</br> </text>
+</l10n>
+
+</modDesc>
