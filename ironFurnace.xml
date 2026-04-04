@@ -65,6 +65,10 @@
 
     <infoTrigger triggerNode="infoTrigger"/>
 
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart filename="productionpoints/ironFurnace/props.i3d" node="0" linkNode="propsLinkNode" />
+    </dynamicallyLoadedParts>
+
     <lights>
         <group weatherRequiredFlags="NIGHT" />
 
