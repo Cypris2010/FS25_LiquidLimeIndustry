@@ -152,12 +152,13 @@
             </animationNodes>
             <effectNodes>
                 <effectNode effectClass="MorphPositionEffect" effectNode="effectBelt" materialType="belt" delay="0" fadeTime="2" speed="0.9" scrollLength="9" scrollSpeed="0.8"/>
-            </effectNodes>
+            </effectNodes> 
+  
+            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadingStationAINode" fillTypes="WATER DIESEL"/>           
         </sellingStation>
-        <sellingStation node="sellingStation" supportsExtension="false">
-            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadingStationAINode" fillTypes="WATER DIESEL"/>
-
-        </sellingStation>
+        
+            
+        
         <palletSpawner>
             <spawnPlaces>
                 <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
@@ -187,6 +188,7 @@
         <triggerMarker node="aiUnloadingNodePallet" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d" />
         <triggerMarker node="markerLoadingLime" adjustToGround="true" filename="$data/shared/assets/marker/markerIconLoad.i3d" />
         <triggerMarker node="markerLoading" adjustToGround="true" filename="$data/shared/assets/marker/markerIconLoad.i3d" />
+        <triggerMarker node="unloadingStationAINode" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d" />
         
     </triggerMarkers>
 
