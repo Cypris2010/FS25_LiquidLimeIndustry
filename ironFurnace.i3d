@@ -96,7 +96,7 @@
       <Texture fileId="64"/>
       <Normalmap fileId="5"/>
     </Material>
-    <Material name="conveyorBelt_mat" materialId="344" customShaderId="32">
+    <Material name="conveyorBelt_mat" materialId="7" customShaderId="32">
       <Texture fileId="29"/>
       <Normalmap fileId="30"/>
       <Glossmap fileId="31"/>
@@ -333,7 +333,7 @@
               <TransformGroup name="oreConveyor" clipDistance="300" nodeId="149"/>
               <Shape name="ironFurnaceProps" shapeId="16" clipDistance="300" nodeId="150" castsShadows="true" receiveShadows="true" materialIds="24"/>
               <Shape name="ironFurnaceWindows" shapeId="17" clipDistance="300" nodeId="151" castsShadows="false" receiveShadows="true" materialIds="32"/>
-              <Shape name="conveyorBelt" shapeId="18" clipDistance="300" nodeId="152" castsShadows="true" receiveShadows="true" materialIds="344"/>
+              <Shape name="conveyorBelt" shapeId="18" clipDistance="300" nodeId="152" castsShadows="true" receiveShadows="true" materialIds="7"/>
             </Shape>
             <TransformGroup name="propsLinkNode" nodeId="153"/>
           </TransformGroup>
@@ -368,16 +368,16 @@
           <Shape name="cube" translation="0.225069 12.2697 8.8383" scale="1 2.1107 1" shapeId="29" nodeId="185" castsShadows="false" receiveShadows="false" distanceBlending="false" materialIds="30"/>
         </TransformGroup>
         <TransformGroup name="gameplay" translation="0 0 -0.315214" nodeId="186">
-          <TransformGroup name="loadingStation" translation="0 0 0.0145276" nodeId="187">
-            <Shape name="loadingTrigger" translation="0 2.06123 0.0650809" scale="1.37713 1 1.46824" shapeId="31" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="188" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="25"/>
-            <TransformGroup name="dischargeNode" translation="0 3.4728 0.0762255" nodeId="189"/>
-            <TransformGroup name="aiNodeLoading" translation="3.23721e-07 0 0.0476063" rotation="0 -90 0" nodeId="190"/>
-            <TransformGroup name="dischargeEffect" translation="-0.250451 3.20747 0.0420734" nodeId="191">
-              <Shape name="pipeEffect" translation="4.44089e-18 4.21182 2.79223e-07" rotation="90 0 0" scale="2.09341 2.05546 2" shapeId="32" clipDistance="300" nodeId="192" castsShadows="true" receiveShadows="true" materialIds="8"/>
-              <Shape name="pipeEffectSmoke" translation="-5.31797e-15 -2.01783 -2.04636e-14" shapeId="33" clipDistance="100" nodeId="193" castsShadows="true" receiveShadows="true" materialIds="8"/>
+          <TransformGroup name="loadingStationLime" translation="0 0 0.0145276" nodeId="187">
+            <Shape name="loadingTriggerLime" translation="0 2.06123 0.0650809" scale="1.37713 1 1.46824" shapeId="31" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="188" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="25"/>
+            <TransformGroup name="dischargeNodeLime" translation="0 3.4728 0.0762255" nodeId="189"/>
+            <TransformGroup name="aiNodeLoadingLime" translation="3.23721e-07 0 0.0476063" rotation="0 -90 0" nodeId="190"/>
+            <TransformGroup name="dischargeEffectLime" translation="-0.250451 3.20747 0.0420734" nodeId="191">
+              <Shape name="pipeEffectLime" translation="4.44089e-18 4.21182 2.79223e-07" rotation="90 0 0" scale="2.09341 2.05546 2" shapeId="32" clipDistance="300" nodeId="192" castsShadows="true" receiveShadows="true" materialIds="8"/>
+              <Shape name="pipeEffectSmokeLime" translation="-5.31797e-15 -2.01783 -2.04636e-14" shapeId="33" clipDistance="100" nodeId="193" castsShadows="true" receiveShadows="true" materialIds="8"/>
             </TransformGroup>
           </TransformGroup>
-          <TransformGroup name="storageFarm" translation="0 0 0.0446695" nodeId="194"/>
+          <TransformGroup name="storageFarmLime" translation="0 0 0.0446695" nodeId="194"/>
           <TransformGroup name="mapPosition" translation="0 0 0.0596167" nodeId="195"/>
           <TransformGroup name="markerLoading" translation="0 0 0.0371529" nodeId="196"/>
           <TransformGroup name="teleport" translation="0 0.1 0.0726618" nodeId="197"/>
