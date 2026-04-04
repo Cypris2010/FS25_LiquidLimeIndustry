@@ -167,6 +167,11 @@
                 <effectNode effectNode="pipeEffectSmokeLime" materialType="unloadingSmoke" fadeTime="0.5"/>
             </loadTrigger>
         </loadingStation>
+
+        <sounds>
+            <idle   file="productionpoints/ironFurnace/sounds/ironFurnaceIdle.wav" linkNode="0>" loops="0" volumeScale="2.3" innerRadius="7" outerRadius="50" supportsReverb="false"/>
+            <active file="productionpoints/ironFurnace/sounds/ironFurnaceWork.wav" linkNode="0>" loops="0" volumeScale="1.8" innerRadius="7" outerRadius="40" supportsReverb="false"/>
+        </sounds>
     </productionPoint>
 
 
