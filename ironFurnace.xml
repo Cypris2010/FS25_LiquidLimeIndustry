@@ -154,6 +154,10 @@
                 <effectNode effectClass="MorphPositionEffect" effectNode="effectBelt" materialType="belt" delay="0" fadeTime="2" speed="0.9" scrollLength="9" scrollSpeed="0.8"/>
             </effectNodes>
         </sellingStation>
+        <sellingStation node="sellingStation" supportsExtension="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" aiNode="unloadingStationAINode" fillTypes="WATER DIESEL"/>
+
+        </sellingStation>
         <palletSpawner>
             <spawnPlaces>
                 <spawnPlace startNode="palletAreaStart01" endNode="palletAreaEnd01"/>
