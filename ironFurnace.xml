@@ -178,6 +178,11 @@
         <loadingStation supportsExtension="false" >
             <loadTrigger triggerNode="loadingTrigger" fillTypes="LIQUIDLIME" fillLitersPerSecond="2000">
             </loadTrigger>
+
+            <loadTrigger triggerNode="0>2|0|0" fillTypes="LIME" fillLitersPerSecond="2000" infiniteCapacity="true" aiNode="0>2|0|2">
+                <effectNode effectClass="PipeEffect" effectNode="0>2|0|3|0"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="0>2|0|3|1" materialType="unloadingSmoke" fadeTime="0.5" />
+            </loadTrigger>            
         </loadingStation>
 
     </productionPoint>
