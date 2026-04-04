@@ -168,6 +168,21 @@
             </loadTrigger>
         </loadingStation>
     </productionPoint>
+
+    <sounds>
+        <idle   file="productionpoints/ironFurnace/sounds/ironFurnaceIdle.wav" linkNode="0>" loops="0" volumeScale="2.3" innerRadius="7" outerRadius="50" supportsReverb="false"/>
+        <active file="productionpoints/ironFurnace/sounds/ironFurnaceWork.wav" linkNode="0>" loops="0" volumeScale="1.8" innerRadius="7" outerRadius="40" supportsReverb="false"/>
+    </sounds>
+    </productionPoint>
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01"/>
+        <triggerMarker node="warningStripes02"/>
+        <triggerMarker node="playerTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconWrench.i3d" />
+        <triggerMarker node="unloadTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d" />
+        <triggerMarker node="aiUnloadingNodePallet" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d" />
+    </triggerMarkers>
+
     <hotspots>
         <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="playerTriggerMarker"/>
     </hotspots>
