@@ -161,7 +161,7 @@
             </spawnPlaces>
         </palletSpawner>
         <loadingStation supportsExtension="false">
-            <loadTrigger triggerNode="loadingTrigger" fillTypes="LIQUIDLIME" fillLitersPerSecond="2000"/>
+            <loadTrigger triggerNode="loadingTrigger" fillTypes="LIQUIDLIME" fillLitersPerSecond="2000"/></loadTrigger>
             <loadTrigger triggerNode="loadingTriggerLime" fillTypes="LIME" fillLitersPerSecond="2000" infiniteCapacity="true" aiNode="aiNodeLoadingLime">
                 <effectNode effectClass="PipeEffect" effectNode="pipeEffectLime" materialType="pipe" fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0"/>
                 <effectNode effectNode="pipeEffectSmokeLime" materialType="unloadingSmoke" fadeTime="0.5"/>
