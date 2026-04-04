@@ -385,8 +385,8 @@
       </TransformGroup>
       <TransformGroup name="liquids" translation="-15.5352 -1.46872e-06 3.29438" rotation="180 270 -180" clipDistance="500" nodeId="198">
         <TransformGroup name="silo" nodeId="199">
-          <TransformGroup name="unloadingStation" nodeId="200">
-            <Shape name="exactFillRootNode" translation="0 -0.139137 4.49116" shapeId="34" static="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="201" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="26"/>
+          <TransformGroup name="unloadingStation" translation="7.14387 -2.93815e-21 -1.9007e-13" nodeId="200">
+            <Shape name="exactFillRootNode" shapeId="34" static="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="201" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="26"/>
             <TransformGroup name="unloadingStationAINode" translation="0 0 4.8" rotation="0 90 0" nodeId="202"/>
           </TransformGroup>
           <TransformGroup name="loadingStation" nodeId="203">
