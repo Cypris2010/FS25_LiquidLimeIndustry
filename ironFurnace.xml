@@ -123,6 +123,24 @@
                     <output fillType="LIQUIDLIME"   amount="1250" />
                 </outputs>
             </production>
+            <production id="LIME1" name="Kalk" cyclesPerHour="8" costsPerActiveHour="20">
+                <inputs>
+                    <input fillType="STONE" amount="650"/>
+                    <input fillType="WOODCHIPS" amount="100"/>
+                </inputs>
+                <outputs>
+                    <output fillType="LIME"   amount="1250" />
+                </outputs>
+            </production>
+            <production id="LIME2" name="Kalk" cyclesPerHour="8" costsPerActiveHour="20">
+                <inputs>
+                    <input fillType="STONE" amount="650"/>
+                    <input fillType="DIESEL" amount="50"/>
+                </inputs>
+                <outputs>
+                    <output fillType="LIME"   amount="1250" />
+                </outputs>
+            </production>
         </productions>
         <effectNodes>
             <effectNode effectClass="ParticleEffect" effectNode="smokeEffectChimneyShape01" particleType="SMOKE_CHIMNEY" emitCountScale="0.5"/>
