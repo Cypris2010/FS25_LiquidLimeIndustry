@@ -397,7 +397,7 @@
           <TransformGroup name="refillMarker" translation="-5 0 5" nodeId="207"/>
           <TransformGroup name="storage" nodeId="208"/>
           <TransformGroup name="mapPosition" translation="5 0 10" nodeId="209"/>
-          <TransformGroup name="markerLoading" translation="0 0 4.0392" clipDistance="150" nodeId="210"/>
+          <TransformGroup name="markerLoading" translation="-1.46827e-14 -5.35668e-22 5.17831" clipDistance="150" nodeId="210"/>
         </TransformGroup>
         <TransformGroup name="visuals" nodeId="211">
           <TransformGroup name="visuals_lod" lodDistance="0 70" nodeId="212">
