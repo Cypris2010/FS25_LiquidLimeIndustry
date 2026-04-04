@@ -85,42 +85,42 @@
         <productions>
             <production id="LIQUIDLIME1" name="Flüssigkalk" cyclesPerHour="8" costsPerActiveHour="20">
                 <inputs>
-                    <input fillType="STONE" amount="65"/>
-					<input fillType="WATER" amount="50"/>
-                    <input fillType="DIESEL" amount="5"/>
+                    <input fillType="STONE" amount="650"/>
+					<input fillType="WATER" amount="500"/>
+                    <input fillType="DIESEL" amount="50"/>
                 </inputs>
                 <outputs>
-                    <output fillType="LIQUIDLIME"   amount="100" />
+                    <output fillType="LIQUIDLIME"   amount="1000" />
                 </outputs>
             </production>
 			<production id="LIQUIDLIME2" name="Flüssigkalk" cyclesPerHour="8" costsPerActiveHour="20">
                 <inputs>
-                    <input fillType="STONE" amount="65"/>
-					<input fillType="WATER" amount="50"/>
-                    <input fillType="WOODCHIPS" amount="10"/>
+                    <input fillType="STONE" amount="650"/>
+					<input fillType="WATER" amount="500"/>
+                    <input fillType="WOODCHIPS" amount="100"/>
                 </inputs>
                 <outputs>
-                    <output fillType="LIQUIDLIME"   amount="100" />
+                    <output fillType="LIQUIDLIME"   amount="1000" />
                 </outputs>
             </production>
 			<production id="LIQUIDLIME3" name="Flüssigkalk" cyclesPerHour="8" costsPerActiveHour="20">
                 <inputs>
-                    <input fillType="LIME" amount="65"/>
-					<input fillType="WATER" amount="50"/>
-                    <input fillType="DIESEL" amount="5"/>
+                    <input fillType="LIME" amount="650"/>
+					<input fillType="WATER" amount="500"/>
+                    <input fillType="DIESEL" amount="50"/>
                 </inputs>
                 <outputs>
-                    <output fillType="LIQUIDLIME"   amount="125" />
+                    <output fillType="LIQUIDLIME"   amount="1250" />
                 </outputs>
             </production>
 			<production id="LIQUIDLIME4" name="Flüssigkalk" cyclesPerHour="8" costsPerActiveHour="20">
                 <inputs>
-                    <input fillType="LIME" amount="65"/>
-					<input fillType="WATER" amount="50"/>
-                    <input fillType="WOODCHIPS" amount="10"/>
+                    <input fillType="LIME" amount="650"/>
+					<input fillType="WATER" amount="500"/>
+                    <input fillType="WOODCHIPS" amount="100"/>
                 </inputs>
                 <outputs>
-                    <output fillType="LIQUIDLIME"   amount="125" />
+                    <output fillType="LIQUIDLIME"   amount="1250" />
                 </outputs>
             </production>
         </productions>
@@ -131,12 +131,12 @@
         </effectNodes>
 
         <storage isExtension="false" fillLevelSyncThreshold="50">
-            <capacity fillType="STONE"			capacity="50000" />
-            <capacity fillType="WATER"			capacity="50000" />
-            <capacity fillType="DIESEL"			capacity="50000" />
-            <capacity fillType="LIME"			capacity="50000" />
-            <capacity fillType="WOODCHIPS"		capacity="50000" />
-            <capacity fillType="LIQUIDLIME"		capacity="100000" />
+            <capacity fillType="STONE"			capacity="500000" />
+            <capacity fillType="WATER"			capacity="500000" />
+            <capacity fillType="DIESEL"			capacity="500000" />
+            <capacity fillType="LIME"			capacity="500000" />
+            <capacity fillType="WOODCHIPS"		capacity="500000" />
+            <capacity fillType="LIQUIDLIME"		capacity="1000000" />
         </storage>
 
         <sellingStation node="sellingStation" supportsExtension="false">
