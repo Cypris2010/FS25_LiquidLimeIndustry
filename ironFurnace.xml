@@ -160,10 +160,6 @@
                 <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
             </spawnPlaces>
         </palletSpawner>
-<<<<<<< HEAD
-        <loadingStation supportsExtension="false">
-            <loadTrigger triggerNode="loadingTrigger" fillTypes="LIQUIDLIME" fillLitersPerSecond="2000"/>
-=======
 
         <loadingStation supportsExtension="false" >
             <loadTrigger triggerNode="loadingTrigger" fillTypes="LIQUIDLIME" fillLitersPerSecond="2000">
@@ -173,7 +169,7 @@
                 <effectNode effectClass="PipeEffect" effectNode="0>2|0|3|0"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
                 <effectNode                          effectNode="0>2|0|3|1" materialType="unloadingSmoke" fadeTime="0.5" />
             </loadTrigger>            
->>>>>>> f4d9d0dcddfbf90662a47784e16323293c41fbb0
+
         </loadingStation>
     </productionPoint>
     <hotspots>
