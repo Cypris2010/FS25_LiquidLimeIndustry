@@ -146,7 +146,7 @@
             <capacity fillType="LIQUIDLIME" capacity="1000000"/>
         </storage>
         <sellingStation node="sellingStation" supportsExtension="false">
-            <unloadTrigger exactFillRootNode="unloadTrigger" aiNode="aiUnloadingNode" fillTypes="STONE"/>
+            <unloadTrigger exactFillRootNode="unloadTrigger" aiNode="aiUnloadingNode" fillTypes="STONE LIME WOODCHIPS"/>
             <animationNodes>
                 <animationNode class="ScrollingAnimation" node="conveyorBelt" rotSpeed="-20" rotAxis="1" shaderComponentScale="-1 0 0 0" scrollSpeed="-1" shaderParameterName="offsetUV"/>
             </animationNodes>
@@ -165,9 +165,9 @@
             <loadTrigger triggerNode="loadingTrigger" fillTypes="LIQUIDLIME" fillLitersPerSecond="2000">
             </loadTrigger>
 
-            <loadTrigger triggerNode="0>2|0|0" fillTypes="LIME" fillLitersPerSecond="2000" infiniteCapacity="true" aiNode="0>2|0|2">
-                <effectNode effectClass="PipeEffect" effectNode="0>2|0|3|0"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
-                <effectNode                          effectNode="0>2|0|3|1" materialType="unloadingSmoke" fadeTime="0.5" />
+            <loadTrigger triggerNode="loadingTriggerLime" fillTypes="LIME" fillLitersPerSecond="2000" infiniteCapacity="true" aiNode="aiNodeLoadingLime">
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffectLime"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
+                <effectNode                          effectNode="pipeEffectSmokeLime" materialType="unloadingSmoke" fadeTime="0.5" />
             </loadTrigger>            
 
         </loadingStation>
