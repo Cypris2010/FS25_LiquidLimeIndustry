@@ -160,16 +160,12 @@
                 <spawnPlace startNode="palletAreaStart02" endNode="palletAreaEnd02"/>
             </spawnPlaces>
         </palletSpawner>
-
-        <loadingStation supportsExtension="false" >
-            <loadTrigger triggerNode="loadingTrigger" fillTypes="LIQUIDLIME" fillLitersPerSecond="2000">
-            </loadTrigger>
-
+        <loadingStation supportsExtension="false">
+            <loadTrigger triggerNode="loadingTrigger" fillTypes="LIQUIDLIME" fillLitersPerSecond="2000"/>
             <loadTrigger triggerNode="loadingTriggerLime" fillTypes="LIME" fillLitersPerSecond="2000" infiniteCapacity="true" aiNode="aiNodeLoadingLime">
-                <effectNode effectClass="PipeEffect" effectNode="pipeEffectLime"      materialType="pipe"           fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0" />
-                <effectNode                          effectNode="pipeEffectSmokeLime" materialType="unloadingSmoke" fadeTime="0.5" />
-            </loadTrigger>            
-
+                <effectNode effectClass="PipeEffect" effectNode="pipeEffectLime" materialType="pipe" fadeTime="0.5" maxBending="0" controlPoint="4.8 0 0 0"/>
+                <effectNode effectNode="pipeEffectSmokeLime" materialType="unloadingSmoke" fadeTime="0.5"/>
+            </loadTrigger>
         </loadingStation>
     </productionPoint>
     <hotspots>
@@ -286,7 +282,7 @@
         <i3dMapping id="pipeEffectSmokeLime" node="0>9|1|0|3|1"/>
         <i3dMapping id="storageFarmLime" node="0>9|1|1"/>
         <i3dMapping id="mapPosition" node="0>9|1|2"/>
-        <i3dMapping id="markerLoading" node="0>9|1|3"/>
+        <i3dMapping id="markerLoadingLime" node="0>9|1|3"/>
         <i3dMapping id="teleport" node="0>9|1|4"/>
         <i3dMapping id="liquids" node="0>10"/>
         <i3dMapping id="silo" node="0>10|0"/>

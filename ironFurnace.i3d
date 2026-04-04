@@ -379,7 +379,7 @@
           </TransformGroup>
           <TransformGroup name="storageFarmLime" translation="0 0 0.0446695" nodeId="194"/>
           <TransformGroup name="mapPosition" translation="0 0 0.0596167" nodeId="195"/>
-          <TransformGroup name="markerLoading" translation="0 0 0.0371529" nodeId="196"/>
+          <TransformGroup name="markerLoadingLime" translation="0 0 0.0371529" nodeId="196"/>
           <TransformGroup name="teleport" translation="0 0.1 0.0726618" nodeId="197"/>
         </TransformGroup>
       </TransformGroup>
