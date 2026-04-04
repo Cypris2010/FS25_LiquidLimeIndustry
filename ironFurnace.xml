@@ -181,6 +181,9 @@
         <triggerMarker node="playerTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconWrench.i3d" />
         <triggerMarker node="unloadTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d" />
         <triggerMarker node="aiUnloadingNodePallet" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d" />
+        <triggerMarker node="markerLoadingLime" adjustToGround="true" filename="$data/shared/assets/marker/markerIconLoad.i3d" />
+        <triggerMarker node="markerLoading" adjustToGround="true" filename="$data/shared/assets/marker/markerIconLoad.i3d" />
+        
     </triggerMarkers>
 
     <hotspots>
