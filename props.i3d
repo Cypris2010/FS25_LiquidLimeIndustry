@@ -7,9 +7,9 @@
   <Files>
     <File fileId="23" filename="$data/shaders/glowShader.xml" />
     <File fileId="8" filename="$data/shaders/placeableShader.xml" />
-    <File fileId="2" filename="../shared/barrelMetalRed_diffuse.png" />
-    <File fileId="3" filename="../shared/barrelMetalRed_normal.png" />
-    <File fileId="4" filename="../shared/barrelMetalRed_specular.png" />
+    <File fileId="2" filename="../shared/barrelMetalRed_diffuse.dds" />
+    <File fileId="3" filename="../shared/barrelMetalRed_normal.dds" />
+    <File fileId="4" filename="../shared/barrelMetalRed_specular.dds" />
     <File fileId="27" filename="../shared/ceilingLamp03_diffuse.png" />
     <File fileId="28" filename="../shared/ceilingLamp03_normal.png" />
     <File fileId="29" filename="../shared/ceilingLamp03_specular.png" />
@@ -20,9 +20,9 @@
     <File fileId="12" filename="$data/maps/textures/shared/props/exteriorCommPanel_normal.png" />
     <File fileId="13" filename="$data/maps/textures/shared/props/exteriorCommPanel_specular.png" />
     <File fileId="17" filename="../shared/industrialACDecals_diffuse.png" />
-    <File fileId="14" filename="../shared/industrialAC_diffuse.png" />
-    <File fileId="15" filename="../shared/industrialAC_normal.png" />
-    <File fileId="16" filename="../shared/industrialAC_specular.png" />
+    <File fileId="14" filename="../shared/industrialAC_diffuse.dds" />
+    <File fileId="15" filename="../shared/industrialAC_normal.dds" />
+    <File fileId="16" filename="../shared/industrialAC_specular.dds" />
     <File fileId="24" filename="../shared/wallLamp02_diffuse.png" />
     <File fileId="25" filename="../shared/wallLamp02_normal.png" />
     <File fileId="26" filename="../shared/wallLamp02_specular.png" />
