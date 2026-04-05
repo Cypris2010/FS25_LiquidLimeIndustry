@@ -5,7 +5,7 @@
         <functions>
             <function>$l10n_function_decoration</function>
         </functions>
-        <image>ironFurnace/store_ironFurnace.png</image>
+        <image>store_ironFurnace.png</image>
         <price>100</price>
         <dailyUpkeep>10</dailyUpkeep>
         <lifetime>1000</lifetime>
