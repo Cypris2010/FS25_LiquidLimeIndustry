@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="94">
+<author>Fabian</author>
+<version>1.0.0.0</version>
+
+<title>
+<en>Lime Factory Industry</en>
+<de>Kalkfabrik Industrie</de>
+<fr>Usine De Chaux</fr>
+<br>Fábrica De Calcário</br>
+<es>Fábrica De Caliza</es>
+<it>Industria della Calce</it>
+<pt>Fábrica de Cal Industrial</pt>
+<ru>Известковый завод</ru>
+<pl>Fabryka Przemysłu Wapiennego</pl>
+<cz>Vápenný průmysl</cz>
+<cs>Vápenný průmysl</cs>
+<nl>Kalkfabriek Industrie</nl>
+<hu>Mészgyár Ipar</hu>
+<tr>Kireç Fabrikası</tr>
+<ro>Industria Fabricii de Var</ro>
+<da>Kalkfabrik Industri</da>
+<fi>Kalkkiteollisuus</fi>
+<no>Kalkfabrikk Industri</no>
+<sv>Kalkfabrik Industri</sv>
+<uk>Вапняний завод</uk>
+<jp>石灰工場</jp>
+<kr>석회 공장</kr>
+<ct>石灰工廠</ct>
+<ea>石灰工厂</ea>
+<fc>Usine De Chaux Industrielle</fc>
+<vi>Công Nghiệp Nhà Máy Vôi</vi>
+<id>Industri Pabrik Kapur</id>
+</title>
+
+<description>
+<en><![CDATA[A factory that turns stones into limestone.
+-Category: Placeable - Production - Factories
+-Price: 80.000 $
+-Monthly upkeep: $350
+-Capacity: 45.000 l]]></en>
+<de><![CDATA[Eine Fabrik, die Steine in Kalkstein verwandelt.
+-Kategorie: Platzierbar - Produktion - Fabriken
+-Preis: 80.000 €
+-Monatliche Instandhaltung: 350€
+-Kapazität: 45.000 l]]></de>
+<fr><![CDATA[Une usine qui transforme les pierres en calcaire.
+-Catégorie : Placeable - Production - Usines
+-Prix : 80.000 €
+-Entretien mensuel : 350€
+-Capacité : 45.000 l]]></fr>
+<br><![CDATA[Uma fábrica que transforma as pedras em calcário.
+-Categoria: Colocáveis - Produção - Fábricas
+-Preço: 80.000 $
+-Manutenção mensal: 350$
+-Capacidade: 45.000 l]]></br>
+<es><![CDATA[Una fábrica que convierte piedras en piedra caliza.
+-Categoría: Colocable - Producción - Fábricas
+-Precio: 80.000 $
+-Mantenimiento mensual: 350$
+-Capacidad: 45.000 l]]></es>
+<it><![CDATA[Una fabbrica che trasforma le pietre in calcare.
+-Categoria: Posizionabile - Produzione - Fabbriche
+-Prezzo: 80.000 €
+-Manutenzione mensile: 350€
+-Capacità: 45.000 l]]></it>
+<pt><![CDATA[Uma fábrica que transforma pedras em calcário.
+-Categoria: Colocável - Produção - Fábricas
+-Preço: 80.000 €
+-Manutenção mensal: 350€
+-Capacidade: 45.000 l]]></pt>
+<ru><![CDATA[Завод по переработке камней в известняк.
+-Категория: Размещаемое - Производство - Заводы
+-Цена: 80.000 $
+-Ежемесячное обслуживание: 350$
+-Вместимость: 45.000 л]]></ru>
+<pl><![CDATA[Fabryka przetwarzająca kamienie na wapień.
+-Kategoria: Do umieszczenia - Produkcja - Fabryki
+-Cena: 80.000 $
+-Miesięczne utrzymanie: 350$
+-Pojemność: 45.000 l]]></pl>
+<cz><![CDATA[Továrna zpracovávající kameny na vápenec.
+-Kategorie: Umístitelné - Výroba - Továrny
+-Cena: 80.000 $
+-Měsíční údržba: 350$
+-Kapacita: 45.000 l]]></cz>
+<cs><![CDATA[Továrna zpracovávající kameny na vápenec.
+-Kategorie: Umístitelné - Výroba - Továrny
+-Cena: 80.000 $
+-Měsíční údržba: 350$
+-Kapacita: 45.000 l]]></cs>
+<nl><![CDATA[Een fabriek die stenen omzet in kalksteen.
+-Categorie: Plaatsbaar - Productie - Fabrieken
+-Prijs: 80.000 €
+-Maandelijks onderhoud: 350€
+-Capaciteit: 45.000 l]]></nl>
+<hu><![CDATA[Egy gyár, amely köveket mészkővé dolgoz fel.
+-Kategória: Elhelyezhető - Termelés - Gyárak
+-Ár: 80.000 $
+-Havi fenntartás: 350$
+-Kapacitás: 45.000 l]]></hu>
+<tr><![CDATA[Taşları kireçtaşına dönüştüren bir fabrika.
+-Kategori: Yerleştirilebilir - Üretim - Fabrikalar
+-Fiyat: 80.000 $
+-Aylık bakım: 350$
+-Kapasite: 45.000 l]]></tr>
+<ro><![CDATA[O fabrică care transformă pietrele în calcar.
+-Categorie: De plasat - Producție - Fabrici
+-Preț: 80.000 $
+-Întreținere lunară: 350$
+-Capacitate: 45.000 l]]></ro>
+<da><![CDATA[En fabrik der omdanner sten til kalksten.
+-Kategori: Placerbar - Produktion - Fabrikker
+-Pris: 80.000 $
+-Månedlig vedligeholdelse: 350$
+-Kapacitet: 45.000 l]]></da>
+<fi><![CDATA[Tehdas, joka jalostaa kivet kalkkikikiveksi.
+-Kategoria: Sijoitettava - Tuotanto - Tehtaat
+-Hinta: 80.000 $
+-Kuukausittainen ylläpito: 350$
+-Kapasiteetti: 45.000 l]]></fi>
+<no><![CDATA[En fabrikk som gjør om stein til kalkstein.
+-Kategori: Plasserbar - Produksjon - Fabrikker
+-Pris: 80.000 $
+-Månedlig vedlikehold: 350$
+-Kapasitet: 45.000 l]]></no>
+<sv><![CDATA[En fabrik som omvandlar stenar till kalksten.
+-Kategori: Placerbar - Produktion - Fabriker
+-Pris: 80.000 $
+-Månadsunderhåll: 350$
+-Kapacitet: 45.000 l]]></sv>
+<uk><![CDATA[Завод з переробки каміння на вапняк.
+-Категорія: Розміщуване - Виробництво - Заводи
+-Ціна: 80.000 $
+-Щомісячне обслуговування: 350$
+-Місткість: 45.000 л]]></uk>
+<jp><![CDATA[石を石灰岩に加工する工場です。
+-カテゴリ: 設置可能 - 生産 - 工場
+-価格: 80.000 $
+-月間維持費: 350$
+-容量: 45.000 l]]></jp>
+<kr><![CDATA[돌을 석회암으로 가공하는 공장입니다.
+-카테고리: 배치 가능 - 생산 - 공장
+-가격: 80.000 $
+-월 유지비: 350$
+-용량: 45.000 l]]></kr>
+<ct><![CDATA[將石頭加工成石灰石的工廠。
+-類別：可放置 - 生產 - 工廠
+-價格：80.000 $
+-每月維護費：350$
+-容量：45.000 l]]></ct>
+<ea><![CDATA[将石头加工成石灰石的工厂。
+-类别：可放置 - 生产 - 工厂
+-价格：80.000 $
+-每月维护费：350$
+-容量：45.000 l]]></ea>
+<fc><![CDATA[Une usine qui transforme les pierres en calcaire.
+-Catégorie : Placeable - Production - Usines
+-Prix : 80.000 $
+-Entretien mensuel : 350$
+-Capacité : 45.000 l]]></fc>
+<vi><![CDATA[Nhà máy chế biến đá thành đá vôi.
+-Danh mục: Có thể đặt - Sản xuất - Nhà máy
+-Giá: 80.000 $
+-Chi phí bảo trì hàng tháng: 350$
+-Sức chứa: 45.000 l]]></vi>
+<id><![CDATA[Pabrik yang mengubah batu menjadi batu kapur.
+-Kategori: Dapat ditempatkan - Produksi - Pabrik
+-Harga: 80.000 $
+-Perawatan bulanan: 350$
+-Kapasitas: 45.000 l]]></id>
+</description>
+
+<iconFilename>icon_LiquidLimeIndustry.dds</iconFilename>
+
+<multiplayer supported="true" />
+
+<storeItems>
+<storeItem xmlFilename="ironFurnace.xml"/>
+</storeItems>
+
+
+<l10n>
+<text name="shopItem_limeProcessing">
+    <en>Lime factory</en>
+    <de>Kalkfabrik</de>
+    <fr>Usine de chaux</fr>
+    <br>Fábrica de calcário</br>
+    <es>Fábrica de caliza</es>
+    <it>Fabbrica di calce</it>
+    <pt>Fábrica de cal</pt>
+    <ru>Известковый завод</ru>
+    <pl>Fabryka wapna</pl>
+    <cz>Vápenná továrna</cz>
+    <cs>Vápenná továrna</cs>
+    <nl>Kalkfabriek</nl>
+    <hu>Mészgyár</hu>
+    <tr>Kireç Fabrikası</tr>
+    <ro>Fabrică de var</ro>
+    <da>Kalkfabrik</da>
+    <fi>Kalkkitehdas</fi>
+    <no>Kalkfabrikk</no>
+    <sv>Kalkfabrik</sv>
+    <uk>Вапняний завод</uk>
+    <jp>石灰工場</jp>
+    <kr>석회 공장</kr>
+    <ct>石灰工廠</ct>
+    <ea>石灰工厂</ea>
+    <fc>Usine de chaux</fc>
+    <vi>Nhà máy vôi</vi>
+    <id>Pabrik Kapur</id>
+</text>
+<text name="function_productionPointLime">
+    <en>In this factory, the stones collected from the fields are processed into limestone.</en>
+    <de>In dieser Fabrik werden die auf den Feldern gesammelten Steine durch einen Prozess zu Kalkstein verarbeitet.</de>
+    <fr>Dans cette usine, les pierres collectées dans les champs sont transformées en calcaire.</fr>
+    <br>Essa fábrica você leva as pedras recolhidas dos terrenos, e através de um processo elas irão se tornar calcário.</br>
+    <es>En esta fábrica, las piedras recogidas de los campos se procesan y se convierten en piedra caliza.</es>
+    <it>In questa fabbrica, le pietre raccolte dai campi vengono trasformate in calcare.</it>
+    <pt>Nesta fábrica, as pedras recolhidas dos campos são processadas e transformadas em calcário.</pt>
+    <ru>На этом заводе камни, собранные с полей, перерабатываются в известняк.</ru>
+    <pl>W tej fabryce kamienie zebrane z pól są przetwarzane na wapień.</pl>
+    <cz>V této továrně jsou kameny sebrané z polí zpracovávány na vápenec.</cz>
+    <cs>V této továrně jsou kameny sebrané z polí zpracovávány na vápenec.</cs>
+    <nl>In deze fabriek worden de stenen die van de velden zijn verzameld verwerkt tot kalksteen.</nl>
+    <hu>Ebben a gyárban a mezőkről összegyűjtött köveket mészkővé dolgozzák fel.</hu>
+    <tr>Bu fabrikada tarlalardan toplanan taşlar kireçtaşına işlenir.</tr>
+    <ro>În această fabrică, pietrele colectate de pe câmpuri sunt procesate în calcar.</ro>
+    <da>I denne fabrik forarbejdes sten samlet fra markerne til kalksten.</da>
+    <fi>Tässä tehtaassa pelloilta kerätyt kivet jalostetaan kalkkikikiveksi.</fi>
+    <no>I denne fabrikken blir steiner samlet fra markene bearbeidet til kalkstein.</no>
+    <sv>I denna fabrik bearbetas stenar samlade från fälten till kalksten.</sv>
+    <uk>На цьому заводі каміння, зібране з полів, переробляється на вапняк.</uk>
+    <jp>この工場では、畑から集めた石を石灰岩に加工します。</jp>
+    <kr>이 공장에서는 들판에서 수집한 돌을 석회암으로 가공합니다.</kr>
+    <ct>在這座工廠中，從田地收集的石頭被加工成石灰石。</ct>
+    <ea>在这座工厂中，从田地收集的石头被加工成石灰石。</ea>
+    <fc>Dans cette usine, les pierres collectées dans les champs sont transformées en calcaire.</fc>
+    <vi>Trong nhà máy này, đá thu thập từ các cánh đồng được chế biến thành đá vôi.</vi>
+    <id>Di pabrik ini, batu yang dikumpulkan dari ladang diproses menjadi batu kapur.</id>
+</text>
+</l10n>
+
+</modDesc>
